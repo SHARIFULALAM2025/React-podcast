@@ -1,0 +1,10 @@
+.navLink li a.active{
+    text-decoration: underline;
+    font-size: larger;
+    font-weight: 800;
+    color:green;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 4px;
+
+
+}

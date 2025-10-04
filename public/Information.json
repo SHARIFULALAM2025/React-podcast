@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "category": "Marketing",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 2,
+    "category": "Startup",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 3,
+    "category": "Startup",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 4,
+    "category": "Startup",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 5,
+    "category": "Startup",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 6,
+    "category": "Startup",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 7,
+    "category": "Marketing",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 8,
+    "category": "Marketing",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 9,
+    "category": "Marketing",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 10,
+    "category": "Marketing",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 11,
+    "category": "Marketing",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 12,
+    "category": "Business",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 13,
+    "category": "Business",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 14,
+    "category": "Business",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 15,
+    "category": "Meeting",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 16,
+    "category": "Business",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 17,
+    "category": "Meeting",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 18,
+    "category": "Meeting",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 19,
+    "category": "product",
+    "img": "./img10.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "id": 20,
+    "category": "product",
+    "img": "./img11.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla."
+  },
+  {
+    "id": 21,
+    "category":"product",
+    "img": "./img12.png",
+    "Name": "Eve Madien",
+    "des": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem eget condimentum enim libero ultricies amet odio fringilla. Ut nibh morbi augue porta aliquet commodo. Fermentum auctor lacus eget in ut integer viverra sed. Penatibus tortor consequat."
+  },
+  {
+    "Episode": [
+      {
+        "id": 1,
+        "img": "./iag.png",
+        "title":"Ep How to build a world-class business brand",
+        "des":"Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum."
+      },{
+        "id":2,
+        "img":"./man5.png",
+        "title":"Ep  Getting the first 100 customers for your business",
+        "des":"Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum."
+      },
+
+      {
+        "id":3,
+        "img":"./man6.png",
+        "title":"Ep Should I raise money for my startup, or not?",
+        "des":"Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum."
+      },
+      {
+        "id":4,
+        "img":"./man5.png",
+        "title":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "des":"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officia, dolorem. Neque molestias porro adipisci atque illum debitis"
+      },
+      {
+        "id":5,
+        "img":"./iag.png",
+        "title":"adipisicing elit. Officia, dolorem. Neque molestias porro adipisci atque illum debitis ",
+        "des":"adipisicing elit. Officia, dolorem. Neque molestias porro adipisci atque illum debitis "
+      },
+      {
+        "id":6,
+        "img":"./man6.png",
+        "title":"atque beatae minima optio! Alias quibusdam quam ipsam.",
+        "des":"icing elit.cRepudiandae, pariatur esse. Dolor velit aut cum consequatur veritatis a atque beatae minima optio! Alias quibusdam quam ipsam."
+      },
+      {
+        "id":7,
+        "img":"./man5.png",
+        "title":" dolor sit amet consectetur adipisicing elit.cRepudiandae,",
+        "des":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.cRepudiandae, pariatur esse. Dolor velit aut cum consequatur veritatis a atque beatae minima optio!"
+      },
+      {
+        "id":8,
+        "img":"./iag.png",
+        "title":" consequatur veritatis a atque beatae minima optio! Alias quibusdam quam ipsam.",
+        "des":"Lorem ipsum, dolor sit amet consectetur adipisicing elit.cRepudiandae, pariatur esse. Dolor velit aut cum consequatur veritatis a atque beatae minima optio! Alias quibusdam quam ipsam."
+      }
+    ]
+  }
+]
