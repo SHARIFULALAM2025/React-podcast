@@ -19,11 +19,11 @@ const Listener = ({ users }) => {
  }
   const Star = () => {
     return (
-      <p className="flex gap-3 text-yellow-500">
+      <span className="flex gap-3 text-yellow-500">
         {Array.from({ length: 5 }).map((_, index) => (
           <FaRegStar key={index}></FaRegStar>
         ))}
-      </p>
+      </span>
     )
   }
 

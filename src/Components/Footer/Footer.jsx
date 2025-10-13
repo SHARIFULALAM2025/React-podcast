@@ -1,5 +1,7 @@
 import React from 'react';
 import Container from '../Container/Container'
+import { Link, NavLink } from 'react-router';
+import { NavbarData } from '../Navbar/NavbarData/Data';
 const Footer = () => {
     return (
       <footer className="relative  mt-[12.5rem]">
@@ -7,33 +9,31 @@ const Footer = () => {
           <Container>
             <div className="text-white grid grid-cols-2 gap-4 md:grid-cols-4 pt-[3.5rem] p-2 md:mt-8">
               <div className="">
-                <a href="/" className="">
-                  <h1 className="">podcast</h1>
-                </a>
+                <Link to="/">
+                  <div className="flex items-center gap-3">
+                    <figure>
+                      <img src="/logo.png" alt="" className="w-6 h-6" />
+                    </figure>
+                    <h1 className="">
+                      {' '}
+                      <h1 className="text-2xl font-bold text-sky-700">
+                        Podcast website
+                      </h1>
+                    </h1>
+                  </div>
+                </Link>
               </div>
               <div className="">
                 <h1 className="">pages</h1>
-                <ul className="space-y-2 pt-3">
-                  <li>
-                    <a href="/Home" className="">
-                      Home
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/Podcast" className="">
-                      Podcast
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/Blog" className="">
-                      Blog
-                    </a>
-                  </li>
-                  <li>
-                    <a href="/Host" className="">
-                      Host
-                    </a>
-                  </li>
+                <ul className=" navLink">
+                  {NavbarData.map((item) => (
+                    <li className="font-semibold text-2xl" key={item.id}>
+                      <NavLink to={item.path}>
+                        {item.icon}
+                        {item.name}
+                      </NavLink>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div className="">

@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import '../../App.css'
-import { NavbarData } from './NavbarData/Data'
+
 import { FaFacebookF } from 'react-icons/fa'
 import { FaLinkedinIn } from 'react-icons/fa'
 import { AiOutlineYoutube } from 'react-icons/ai'
@@ -8,9 +8,12 @@ import { FaBars } from 'react-icons/fa'
 import { RxCross2 } from 'react-icons/rx'
 
 import Container from '../Container/Container'
-import { NavLink } from 'react-router'
+import { Link, NavLink } from 'react-router'
+import { NavbarData } from './NavbarData/Data'
 const Navbar = () => {
   const [toggle, setToggle] = useState(false)
+  const mainNav = NavbarData.slice(1, 6);
+
   const handel = () => {
     setToggle(!toggle)
   }
@@ -19,19 +22,27 @@ const Navbar = () => {
     <div className="">
       <Container>
         <nav className="flex justify-between p-1 items-center">
-          <div className="">
-            <a href="/" className="">
-              {' '}
-              <h1 className="text-2xl font-bold text-sky-700">
-                Podcast website
+          <Link to="/">
+            <div className="flex items-center gap-3">
+              <figure>
+                <img src="/logo.png" alt="" className="w-6 h-6" />
+              </figure>
+              <h1 className="">
+                {' '}
+                <h1 className="text-2xl font-bold text-sky-700">
+                  Podcast website
+                </h1>
               </h1>
-            </a>
-          </div>
+            </div>
+          </Link>
           <div className="md:flex gap-5 items-center  hidden">
             <ul className="flex gap-3.5 navLink">
-              {NavbarData.map((item) => (
+              {mainNav.map((item) => (
                 <li className="font-semibold text-2xl" key={item.id}>
-                  <NavLink to={item.path}>{item.name}</NavLink>
+                  <NavLink to={item.path}>
+                    {item.icon}
+                    {item.name}
+                  </NavLink>
                 </li>
               ))}
             </ul>
@@ -66,11 +77,17 @@ const Navbar = () => {
           </div>
           {/* mobile device */}
           {toggle && (
-            <div className="absolute md:hidden mt-[20rem]  rounded-lg p-3 bg-black text-white ">
+            <div className="absolute md:hidden mt-[20rem] z-10  rounded-lg p-3 bg-black text-white ">
               <ul className="flex-col gap-3.5 navLink space-y-2">
                 {NavbarData.map((item) => (
-                  <li className="font-semibold text-2xl hover:cursor-pointer" key={item.id}>
-                    <NavLink to={item.path}>{item.name}</NavLink>
+                  <li
+                    className="font-semibold text-2xl hover:cursor-pointer"
+                    key={item.id}
+                  >
+                    <NavLink to={item.path}>
+                      {item.icon}
+                      {item.name}
+                    </NavLink>
                   </li>
                 ))}
               </ul>
