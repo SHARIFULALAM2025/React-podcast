@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import Container from '../Container/Container';
 import { Link } from 'react-router';
-import { signInWithEmailAndPassword } from 'firebase/auth';
+import { sendEmailVerification, signInWithEmailAndPassword } from 'firebase/auth';
 import { auth } from '../Firebase/Firebase.init';
 
 const Login = () => {
+  const emailRAF=useRef()
   const [error ,setError]=useState("")
   const handelData = (e) => {
     e.preventDefault();
@@ -25,6 +26,16 @@ const Login = () => {
 
 
   }
+  const forgetPass = () => {
+    const Email = emailRAF.current.value
+    console.log('forget', Email)
+    sendEmailVerification(auth, Email)
+      .then(() => {
+      alert("please check your email")
+    })
+
+
+  }
     return (
       <div>
         <Container>
@@ -37,6 +48,7 @@ const Login = () => {
                     <fieldset className="fieldset">
                       <label className="label">Email</label>
                       <input
+                        ref={emailRAF}
                         name="email"
                         type="email"
                         className="input"
@@ -49,7 +61,7 @@ const Login = () => {
                         className="input"
                         placeholder="Password"
                       />
-                      <div>
+                      <div onClick={forgetPass}>
                         <a className="link link-hover">Forgot password?</a>
                       </div>
                       <button type="submit" className="btn btn-neutral mt-4">

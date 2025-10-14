@@ -1,4 +1,4 @@
-import { createUserWithEmailAndPassword } from 'firebase/auth'
+import { createUserWithEmailAndPassword, sendEmailVerification } from 'firebase/auth'
 import React, { useState } from 'react'
 import { auth } from '../Firebase/Firebase.init'
 import { FaEye } from 'react-icons/fa'
@@ -62,6 +62,10 @@ const SignUp = () => {
         console.log(users)
         setSuccess(true)
         e.target.reset()
+        sendEmailVerification(users)
+          .then(() => {
+          alert("please verify your email")
+        })
       })
       .catch((error) => {
         setError(error.message)
