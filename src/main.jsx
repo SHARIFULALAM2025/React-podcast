@@ -12,13 +12,18 @@ import Contact from './Components/Navbar/Pages/Contact'
 import Podcast from './Components/Navbar/Pages/Podcast'
 import Home from './Components/Navbar/Pages/Home'
 import { Suspense } from 'react'
+import Error from './Components/ErrorPage/Error'
 import SingleEpisode from './Components/Single/SingleEpisode'
-const handelPromise = fetch('./Information.json').then((res) => res.json())
-const handelPodcast = fetch('./Podcast.json').then((res) => res.json())
+import SignUp from './Components/Register/SignUp'
+import Login from './Components/LoginPage/Login'
+
+const handelPromise = fetch('../Information.json').then((res) => res.json())
+const handelPodcast = fetch('../Podcast.json').then((res) => res.json())
 const router = createBrowserRouter([
   {
     path: '/',
     Component: Root,
+    errorElement: <Error></Error>,
     children: [
       {
         index: true,
@@ -44,6 +49,9 @@ const router = createBrowserRouter([
       },
       { path: 'Contact', Component: Contact },
       { path: 'SingleEpisode', Component: SingleEpisode },
+      { path: "SignUp", Component: SignUp },
+      {path:"Login",Component:Login}
+
     ],
   },
 ])

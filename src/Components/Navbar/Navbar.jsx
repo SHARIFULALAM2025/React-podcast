@@ -8,30 +8,35 @@ import { FaBars } from 'react-icons/fa'
 import { RxCross2 } from 'react-icons/rx'
 
 import Container from '../Container/Container'
-import { Link, NavLink } from 'react-router'
+import { Link, NavLink, useNavigate } from 'react-router'
 import { NavbarData } from './NavbarData/Data'
 const Navbar = () => {
   const [toggle, setToggle] = useState(false)
-  const mainNav = NavbarData.slice(1, 6);
-
+  const mainNav = NavbarData.slice(1, 6)
+  const navigate = useNavigate()
+  const navigateLogin = useNavigate()
+  const handelRegister = () => {
+    navigate('/SignUp')
+  }
+  const handelLogin = () => {
+    navigateLogin('/Login')
+  }
   const handel = () => {
     setToggle(!toggle)
   }
 
   return (
-    <div className="">
+    <div className="bg-gray-300">
       <Container>
-        <nav className="flex justify-between p-1 items-center">
+        <nav className="flex justify-between p-2 items-center">
           <Link to="/">
             <div className="flex items-center gap-3">
               <figure>
                 <img src="/logo.png" alt="" className="w-6 h-6" />
               </figure>
-              <h1 className="">
-                {' '}
-                <h1 className="text-2xl font-bold text-sky-700">
-                  Podcast website
-                </h1>
+
+              <h1 className="text-2xl font-bold text-sky-700">
+                Podcast website
               </h1>
             </div>
           </Link>
@@ -116,8 +121,37 @@ const Navbar = () => {
                   </AiOutlineYoutube>
                 </a>
               </div>
+              <div className="flex space-x-5">
+                <button
+                  onClick={handelLogin}
+                  className="md:px-6 px-4 py-1.5 md:py-2  rounded-md  bg-fuchsia-500 hover:bg-yellow-400"
+                >
+                  Log in
+                </button>
+                <button
+                  onClick={handelRegister}
+                  className="bg-green-600 md:px-6 px-4 py-1.5 md:py-2  hover:bg-amber-500 rounded-md"
+                >
+                  Sign Up
+                </button>
+              </div>
             </div>
           )}
+          {/* over medium device */}
+          <div className="md:flex space-x-5 hidden">
+            <button
+              onClick={handelLogin}
+              className="md:px-6 px-4 py-1.5 md:py-2 rounded-md  bg-fuchsia-500 hover:bg-yellow-400"
+            >
+              Log in
+            </button>
+            <button
+              onClick={handelRegister}
+              className="bg-green-600 md:px-6 px-4 py-1.5 md:py-2  hover:bg-amber-500 rounded-md"
+            >
+              Sign Up
+            </button>
+          </div>
         </nav>
       </Container>
     </div>

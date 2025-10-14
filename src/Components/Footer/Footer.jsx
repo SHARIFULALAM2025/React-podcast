@@ -14,12 +14,12 @@ const Footer = () => {
                     <figure>
                       <img src="/logo.png" alt="" className="w-6 h-6" />
                     </figure>
-                    <h1 className="">
-                      {' '}
+
+
                       <h1 className="text-2xl font-bold text-sky-700">
                         Podcast website
                       </h1>
-                    </h1>
+                   
                   </div>
                 </Link>
               </div>
