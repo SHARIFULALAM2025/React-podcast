@@ -3,7 +3,7 @@ import React from 'react'
 const PodcastStory = () => {
   return (
     <section className="mt-20 ">
-      <div className="bg-[url('./podcast4.png')] md:h-[586px] relative md:bg-cover bg-no-repeat">
+      <div className="bg-[url('/podcast4.png')] md:h-[586px] relative md:bg-cover bg-no-repeat">
         <div className="flex justify-center items-center p-32">
           <div className="space-y-6 text-white">
             <h1 className="text-3xl font-bold">
@@ -23,10 +23,10 @@ const PodcastStory = () => {
           </div>
         </div>
         <div className="absolute left-0 bottom-0">
-          <img src="./podcast.png" alt="" className="" />
+          <img src="/podcast.png" alt="" className="" />
         </div>
         <div className="bg-[rgba(80,58,231,1)] bottom-0 absolute right-0">
-          <img src="./Host9.png" alt="" />
+          <img src="/Host9.png" alt="" />
         </div>
       </div>
     </section>

@@ -10,7 +10,7 @@ const SingleEpisode = () => {
         <section className="mt-20">
           <div className="md:flex justify-between">
             <div className="">
-              <img src="./man5.png" alt="" />
+              <img src="/man5.png" alt="" />
             </div>
             <div className=" space-y-4">
               <h1 className="">Business</h1>

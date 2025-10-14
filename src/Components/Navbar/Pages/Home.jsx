@@ -42,7 +42,7 @@ const Home = ({ handelPromise }) => {
             </form>
           </div>
           <div className="">
-            <img src="./Audiotrack.png" alt="" />
+            <img src="/Audiotrack.png" alt="" />
           </div>
         </section>
         <Logo></Logo>

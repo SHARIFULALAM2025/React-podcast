@@ -18,16 +18,16 @@ const Receive = () => {
             </button>
           </form>
           <div className="absolute   left-0 right-0 -bottom-[3.59rem] ">
-            <img src="./Vector12.png" alt="" className="w-full object-cover" />
+            <img src="/Vector12.png" alt="" className="w-full object-cover" />
           </div>
           <div className="absolute top-10   left-10 bg-white flex justify-center items-center  rounded-full p-2">
-            <img src="./img7.png" alt="" className="w-14 h-16 -rotate-45" />
+            <img src="/img7.png" alt="" className="w-14 h-16 -rotate-45" />
             <div className="rounded-full bg-green-700 absolute -top-4 flex justify-center items-center p-[.4rem]">
               <span className="text-white text-[.70rem]">+1</span>
             </div>
           </div>
           <div className="absolute bottom-10   right-10 bg-white flex justify-center items-center  rounded-full p-2">
-            <img src="./img7.png" alt="" className="w-10 h-12 rotate-45" />
+            <img src="/img7.png" alt="" className="w-10 h-12 rotate-45" />
             <div className="rounded-full bg-green-700 absolute -top-4 flex justify-center items-center p-[.4rem]">
               <span className="text-white text-[.70rem]">+1</span>
             </div>

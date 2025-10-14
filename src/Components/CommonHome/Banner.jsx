@@ -13,7 +13,7 @@ const Banner = () => {
           </p>
         </div>
         <div className="flex justify-center items-center bg-[rgba(80,58,231,1)] p-7 mt-20">
-          <img src="./Image(6).png" alt="" />
+          <img src="/Image(6).png" alt="" />
         </div>
       </section>
     )

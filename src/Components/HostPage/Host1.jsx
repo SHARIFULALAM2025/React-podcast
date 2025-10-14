@@ -6,7 +6,7 @@ const Host1 = () => {
         <div className="">
           <figure>
             {' '}
-            <img src="./Host3.png" alt="" className="" />
+            <img src="/Host3.png" alt="" className="" />
           </figure>
         </div>
         <div className="space-y-5">

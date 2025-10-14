@@ -19,8 +19,8 @@ const About = () => {
             </p>
             <button className="px-8 py-3 bg-[rgba(80,58,231,1)] text-white font-bold">Subscribe Now!</button>
           </div>
-          <div className="bg-[url('./Line.png')] w-[20rem] h-[15rem] md:w-[30rem]  md:h-[30rem] flex justify-center items-center ">
-            <img src="./img7.png" alt=""  className=" w-[6rem] h-[10rem] md:w-[10rem] md:h-[16rem] "/>
+          <div className="bg-[url('/Line.png')] w-[20rem] h-[15rem] md:w-[30rem]  md:h-[30rem] flex justify-center items-center ">
+            <img src="/img7.png" alt=""  className=" w-[6rem] h-[10rem] md:w-[10rem] md:h-[16rem] "/>
 
           </div>
         </div>

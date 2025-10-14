@@ -4,19 +4,19 @@ const Episode = () => {
     const data = [
       {
         id: 1,
-        img: './man6.png',
+        img: '/man6.png',
         title: 'Ep 1: How to build a world-class business brand',
         des: 'Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum.',
       },
       {
         id: 2,
-        img: './man5.png',
+        img: '/man5.png',
         title: 'Ep 2: Getting the first 100 customers for your business',
         des: 'Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum.',
       },
       {
         id: 3,
-        img: './iag.png',
+        img: '/iag.png',
         title: 'Ep 3: Should I raise money for my startup, or not?',
         des: 'Lorem ipsum at vero eos et accusam et justo duo dolores et ea rebum.',
       },
@@ -40,7 +40,7 @@ const Episode = () => {
               <div className="flex gap-2 items-center">
                 <figure>
                   <img
-                    src="./audio.png"
+                    src="/audio.png"
                     alt=""
                     className="w-5 h-5 "
                   />

@@ -47,7 +47,7 @@ const Text = () => {
           </p>
           <div className="md:flex justify-between">
             <div className="">
-              <img src="./women.png" alt="" className="" />
+              <img src="/women.png" alt="" className="" />
               <h1 className="">Eve Madien</h1>
               <h1 className="">Producer & Art Director</h1>
               <div className="flex gap-2  ">

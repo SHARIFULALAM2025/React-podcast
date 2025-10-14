@@ -86,7 +86,7 @@ const Category = ({ PodcastData }) => {
             <p className="">{des}</p>
             <div className="flex gap-2 items-center">
               <figure>
-                <img src="./audio.png" alt="" className="w-5 h-5 " />
+                <img src="/audio.png" alt="" className="w-5 h-5 " />
               </figure>
               <button onClick={handelNavigate} className="text-red-600">
                 Listen Now

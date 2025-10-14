@@ -67,7 +67,7 @@ const Recent2 = ({ users }) => {
               </p>
               <div className="flex gap-2 items-center">
                 <figure>
-                  <img src="./audio.png" alt="" className="w-5 h-5" />
+                  <img src="/audio.png" alt="" className="w-5 h-5" />
                 </figure>
                 <a href="" className="">
                   Listen Now

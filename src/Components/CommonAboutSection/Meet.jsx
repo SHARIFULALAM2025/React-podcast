@@ -9,7 +9,7 @@ const Meet = () => {
         <div className="grid md:grid-cols-4 grid-cols-1">
           <div className="space-y-2">
             <figure>
-              <img src="./man1.png" alt="" className="" />
+              <img src="/man1.png" alt="" className="" />
             </figure>
             <div className="space-y-1">
               <h1 className="">Jerome Bell</h1>
@@ -23,7 +23,7 @@ const Meet = () => {
           </div>
           <div className="space-y-2">
             <figure>
-              <img src="./man2.png" alt="" className="" />
+              <img src="/man2.png" alt="" className="" />
             </figure>
             <div className="space-y-1">
               <h1 className="">Robert Mill</h1>
@@ -37,7 +37,7 @@ const Meet = () => {
           </div>
           <div className="space-y-2">
             <figure>
-              <img src="./man3.png" alt="" className="" />
+              <img src="/man3.png" alt="" className="" />
             </figure>
             <div className="space-y-1">
               <h1 className="">Rehab Walls</h1>
@@ -51,7 +51,7 @@ const Meet = () => {
           </div>
           <div className="space-y-2">
             <figure>
-              <img src="./man4.png" alt="" className="" />
+              <img src="/man4.png" alt="" className="" />
             </figure>
             <div className="space-y-1">
               <h1 className="">Steve Winston</h1>

@@ -12,14 +12,14 @@ const Footer = () => {
                 <Link to="/">
                   <div className="flex items-center gap-3">
                     <figure>
-                      <img src="/logo.png" alt="" className="w-6 h-6" />
+                      <img src="../logo.png" alt="" className="w-6 h-6" />
                     </figure>
 
 
                       <h1 className="text-2xl font-bold text-sky-700">
                         Podcast website
                       </h1>
-                   
+
                   </div>
                 </Link>
               </div>
@@ -52,19 +52,19 @@ const Footer = () => {
                 <h1 className="font-bold text-xl">Subscribe</h1>
                 <div className="space-y-6 pt-3">
                   <figure className="flex items-center gap-2">
-                    <img src="./Icon.png" alt="" className="w-4 h-4" />
+                    <img src="../Icon.png" alt="" className="w-4 h-4" />
                     <h1 className="text-xs">Apple Podcast</h1>
                   </figure>
                   <figure className="flex items-center gap-2">
-                    <img src="./Lines.png" alt="" className="w-4 h-4" />
+                    <img src="../Lines.png" alt="" className="w-4 h-4" />
                     <h1 className="text-xs">Google Podcast</h1>
                   </figure>
                   <figure className="flex gap-2 items-center">
-                    <img src="./Cloud.png" alt="" className="w-4 h-4" />
+                    <img src="../Cloud.png" alt="" className="w-4 h-4" />
                     <h1 className="text-xs">SOUNDCLOUD Podcast</h1>
                   </figure>
                   <figure className="flex gap-2 items-center">
-                    <img src="./Vector.png" alt="" className="w-4 h-4" />
+                    <img src="../Vector.png" alt="" className="w-4 h-4" />
                     <h1 className="">Spotify</h1>
                   </figure>
                 </div>
@@ -82,23 +82,23 @@ const Footer = () => {
           <div className="grid justify-center space-x-6 md:pt-3 text-white">
             <div className="md:flex grid grid-cols-2 gap-2  md:gap-6">
               <figure className="flex items-center gap-4">
-                <img src="./img5.png" alt="" className="w-3 h-3" />
+                <img src="../img5.png" alt="" className="w-3 h-3" />
                 <h1 className="text-xs">Logoipsum</h1>
               </figure>
               <figure className="flex items-center gap-4">
-                <img src="./img6.png" alt="" className="w-3 h-3" />
+                <img src="../img6.png" alt="" className="w-3 h-3" />
                 <h1 className="text-xs">Logoipsum</h1>
               </figure>
               <div className="flex items-center gap-4">
-                <img src="./img1.png" alt="" className="w-3 h-3" />
+                <img src="../img1.png" alt="" className="w-3 h-3" />
                 <h1 className="text-xs">Logoipsum</h1>
               </div>
               <figure className="flex items-center gap-4">
-                <img src="./img3.png" alt="" className="w-3 h-3" />
+                <img src="../img3.png" alt="" className="w-3 h-3" />
                 <h1 className="text-xs">Logoipsum</h1>
               </figure>
               <figure className="flex items-center gap-4">
-                <img src="./img2.png" alt="" className="w-3 h-3" />
+                <img src="../img2.png" alt="" className="w-3 h-3" />
                 <h1 className="text-xs">Logoipsum</h1>
               </figure>
             </div>

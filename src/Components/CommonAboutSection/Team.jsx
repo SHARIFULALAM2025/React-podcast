@@ -5,7 +5,7 @@ const Team = () => {
       <div className="mt-10 space-y-6">
         <div className="space-y-6">
           <h4 className="text-[2rem]">A few words about our team</h4>
-          <img src="./img9.png" alt="" className="mx-auto" />
+          <img src="/img9.png" alt="" className="mx-auto" />
         </div>
         <div className="grid md:grid-cols-2 grid-cols-1 gap-5">
           <div>

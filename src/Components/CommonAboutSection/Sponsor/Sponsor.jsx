@@ -3,11 +3,11 @@ import React, { useState } from 'react';
 const Sponsor = () => {
     const [Color, setColor] = useState(0);
     const Sponsors = [
-      { id: 1, img: './Vector(9).png', Name: 'Logoipsum' },
-      { id: 2, img: './Vector(10).png', Name: 'Logoipsum' },
-      { id: 3, img: './img1.png', Name: 'Logoipsum' },
-      { id: 4, img: './Vector(11).png', Name: 'Logoipsum' },
-      { id: 5, img: './Vector(12).png', Name: 'Logoipsum' },
+      { id: 1, img: '/Vector(9).png', Name: 'Logoipsum' },
+      { id: 2, img: '/Vector(10).png', Name: 'Logoipsum' },
+      { id: 3, img: '/img1.png', Name: 'Logoipsum' },
+      { id: 4, img: '/Vector(11).png', Name: 'Logoipsum' },
+      { id: 5, img: '/Vector(12).png', Name: 'Logoipsum' },
       { id: 6, img1: 'Become a Sponsor', Name: 'Contact Now' },
     ]
 

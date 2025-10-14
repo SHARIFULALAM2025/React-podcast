@@ -5,7 +5,7 @@ const Video = () => {
     return (
       <section className="md:flex justify-between gap-6 items-center">
         <div className="mt-20 relative">
-          <img src="./Image(7).png" alt="" />
+          <img src="/Image(7).png" alt="" />
           <button className="absolute right-0 top-[10rem] md:-right-6 md:top-[20rem] flex items-center px-12 py-4 gap-3 bg text-white bg-[rgba(80,58,231,1)]">
             <AiOutlineYoutube className='bg-green-800'></AiOutlineYoutube>350+ Videos
           </button>

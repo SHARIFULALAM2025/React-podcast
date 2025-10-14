@@ -13,7 +13,7 @@ const Error = () => {
       <Container>
         <div className="text-center">
           <figure>
-            <img src="/error-404.png" alt="" className="mx-auto" />
+            <img src="../error-404.png" alt="" className="mx-auto" />
           </figure>
           <h1 className="text-3xl font-bold">page not found go back </h1>
 

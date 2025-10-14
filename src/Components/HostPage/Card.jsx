@@ -5,7 +5,7 @@ const Card = () => {
       <section className='grid grid-cols-1 md:grid-cols-4 gap-4 mt-20'>
         <div className="p-5 bg-[rgba(80,58,231,1)] mt-12">
           <img
-            src="./Host8.png"
+            src="/Host8.png"
             alt=""
             className="mx-auto
                 "
@@ -17,7 +17,7 @@ const Card = () => {
         </div>
         <div className="p-5 bg-[rgba(80,58,231,1)]">
           <img
-            src="./Host7.png"
+            src="/Host7.png"
             alt=""
             className="mx-auto
                 "
@@ -29,7 +29,7 @@ const Card = () => {
         </div>
         <div className="p-5 bg-[rgba(80,58,231,1)] mt-12">
           <img
-            src="./Host6.png"
+            src="/Host6.png"
             alt=""
             className="mx-auto
                 "
@@ -41,7 +41,7 @@ const Card = () => {
         </div>
         <div className="p-5 bg-[rgba(80,58,231,1)]">
           <img
-            src="./Host5.png"
+            src="/Host5.png"
             alt=""
             className="mx-auto
                 "

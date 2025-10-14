@@ -20,10 +20,10 @@ const Host2 = () => {
         <div className="relative">
           <figure>
             {' '}
-            <img src="./Host2.png" alt="" className="" />
+            <img src="/Host2.png" alt="" className="" />
           </figure>
           <div className="absolute p-2 bg-[rgba(80,58,231,1)] -bottom-4 md:-left-5">
-            <img src="./Host4.png" alt="" className="w-32 h-8" />
+            <img src="/Host4.png" alt="" className="w-32 h-8" />
           </div>
         </div>
       </div>
